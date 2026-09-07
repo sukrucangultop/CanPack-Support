@@ -1,13 +1,11 @@
 name: Bug report
-description: Something in CanPack does not work the way it should
+description: Something in CanPack does not work
+title: "[Bug]: "
 labels: [bug]
 body:
   - type: markdown
     attributes:
-      value: |
-        **This issue will be public.** Please leave out backup files, screenshots of your
-        belongings, and anything else you would not put on a public page. A description is
-        almost always enough.
+      value: Anyone can read this. Please do not attach backups or screenshots of your things.
   - type: textarea
     id: what-happened
     attributes:
@@ -19,19 +17,19 @@ body:
     id: steps
     attributes:
       label: How to reproduce it
-      description: The steps that bring it about, if you know them.
+      description: If you know.
   - type: input
     id: version
     attributes:
       label: CanPack version
-      description: From Settings → About.
-      placeholder: "0.1.0 (1)"
+      description: Settings → About
+      placeholder: 0.1.0 (1)
     validations:
       required: true
   - type: input
     id: device
     attributes:
       label: Device and iOS version
-      placeholder: "iPhone 15 Pro, iOS 26.1"
+      placeholder: iPhone 15 Pro, iOS 26.1
     validations:
       required: true
