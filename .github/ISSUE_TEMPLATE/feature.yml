@@ -1,0 +1,23 @@
+name: Feature request
+description: Something CanPack should be able to do
+labels: [feature]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This issue will be public.** Please leave out anything personal.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What were you trying to do
+      description: >
+        The problem rather than the solution. Knowing what you were actually trying to achieve
+        is what makes a good answer findable, and it is often not the one that first comes to
+        mind.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What you had in mind
+      description: Optional. How you imagine it working.
