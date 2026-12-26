@@ -4,17 +4,17 @@ _Last updated: 25 December 2026_
 
 ## The short version
 
-**CanPack collects nothing.**
+**CanItFit collects nothing.**
 
-Everything you put into CanPack — your items, their measurements, your containers and your
-plans — stays on your device. None of it is sent anywhere, because CanPack has no server to
+Everything you put into CanItFit — your items, their measurements, your containers and your
+plans — stays on your device. None of it is sent anywhere, because CanItFit has no server to
 send it to.
 
 ## In detail
 
 ### What is stored, and where
 
-CanPack keeps your items, containers and plans in a database on your device, and your
+CanItFit keeps your items, containers and plans in a database on your device, and your
 settings (unit system, default packing options) in the app's own preferences. Both are
 covered by your device's normal protections and are included in your device backup if you
 have one enabled.
@@ -32,15 +32,15 @@ Deleting the app deletes all of it.
   future release adds camera measuring, it will ask, this policy will say so before it does,
   and nothing photographed would be kept or sent — the app has nowhere to send it.
 
-CanPack does not track you across apps or websites, and does not share data with anyone,
+CanItFit does not track you across apps or websites, and does not share data with anyone,
 because it does not have any of your data to share.
 
 ### Crash reports stay on your device
 
-iOS itself records a report when an app crashes or freezes, and CanPack asks the system for a
+iOS itself records a report when an app crashes or freezes, and CanItFit asks the system for a
 copy of its own. Those reports are written to this device and go nowhere.
 
-They are written by iOS, not by CanPack, and they describe the program rather than you: where
+They are written by iOS, not by CanItFit, and they describe the program rather than you: where
 in the code it stopped, how long it was unresponsive, how much memory it was using. Nothing
 you typed is in them — no item names, no measurements, no plans.
 
@@ -54,16 +54,16 @@ something an app can turn on.*
 
 ### Network access
 
-CanPack does not make network requests. The packing engine runs entirely on your device.
+CanItFit does not make network requests. The packing engine runs entirely on your device.
 
 ### Third-party code
 
-There is none. CanPack has no third-party SDKs or dependencies, so no other company's code
+There is none. CanItFit has no third-party SDKs or dependencies, so no other company's code
 runs inside it.
 
 ### Children
 
-CanPack is safe for all ages by construction: there is nothing to collect and nothing to
+CanItFit is safe for all ages by construction: there is nothing to collect and nothing to
 show that is not a box.
 
 ## Changes

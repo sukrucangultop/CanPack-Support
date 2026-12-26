@@ -1,5 +1,5 @@
 name: Bug report
-description: Something in CanPack does not work
+description: Something in CanItFit does not work
 title: "[Bug]: "
 labels: [bug]
 body:
@@ -21,7 +21,7 @@ body:
   - type: input
     id: version
     attributes:
-      label: CanPack version
+      label: CanItFit version
       description: Settings → About
       placeholder: 0.1.0 (1)
     validations:
